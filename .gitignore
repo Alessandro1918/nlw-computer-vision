@@ -8,3 +8,6 @@
 */*.tflite
 */*.task
 */*.joblib
+
+#data
+*/hand_landmarks_data.csv
