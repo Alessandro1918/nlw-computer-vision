@@ -1,0 +1,13 @@
+# misc
+**/.DS_Store
+
+# virtual env
+*/.venv
+
+# models
+*/*.tflite
+*/*.task
+*/*.joblib
+
+#data
+*/hand_landmarks_data.csv

@@ -1,0 +1,3 @@
+requests
+mediapipe     # as of mar-26, it only works with python 3.12 or lower
+opencv-python # cv2
